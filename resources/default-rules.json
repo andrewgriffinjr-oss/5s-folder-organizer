@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "profile_name": "Standard 5S Digital Workspace",
+  "safety": {
+    "never_delete_permanently": true,
+    "protect_os_and_programs": true,
+    "allow_move_user_installers": false,
+    "keep_project_folders_intact": true
+  },
+  "exclusions": {
+    "extensions": [
+      ".lnk",
+      ".url",
+      ".ini",
+      ".cfg"
+    ],
+    "subjects": [],
+    "glob_patterns": [
+      "README*",
+      "LICENSE*",
+      "5S_SOP.md",
+      "RED_TAG_LOG.md"
+    ],
+    "folders": [
+      "DoNotTouch",
+      "KeepAsIs"
+    ],
+    "exclude_modified_within_hours": 0,
+    "max_file_size_mb": 0
+  },
+  "sort_red_tag": {
+    "enabled": true,
+    "stale_days": 90,
+    "review_deadline_days": 30,
+    "red_tag_duplicates": true,
+    "red_tag_temp_artifacts": true,
+    "red_tag_zero_byte_files": true,
+    "temp_patterns": [
+      "*.tmp",
+      "*.temp",
+      "*.bak",
+      "*.old",
+      "*.orig",
+      "~$*",
+      "*.crdownload",
+      "*.part",
+      "*.partial",
+      "* - Copy*"
+    ],
+    "archive_to_zip": false
+  },
+  "set_in_order": {
+    "enabled": true,
+    "active_frequent_days": 14,
+    "route_recent_to_active": true,
+    "organize_subfolders_recursively": false,
+    "homes": {
+      "inbox": "00_Inbox_ToSort",
+      "active": "01_Active_Frequent",
+      "projects": "02_Projects",
+      "documents": "03_Documents",
+      "media": "04_Media",
+      "data_code": "05_Data_and_Code",
+      "reference": "06_Reference",
+      "archive": "99_Archive"
+    },
+    "subject_routes": [
+      {
+        "name": "Finance & Tax",
+        "keywords": ["invoice", "receipt", "tax", "budget", "payroll", "expense", "statement", "w2", "1099"],
+        "destination": "03_Documents/Finance"
+      },
+      {
+        "name": "Legal & Contracts",
+        "keywords": ["contract", "agreement", "nda", "lease", "policy", "legal", "terms"],
+        "destination": "03_Documents/Legal"
+      },
+      {
+        "name": "Meeting Notes & Reports",
+        "keywords": ["meeting", "minutes", "agenda", "report", "summary", "proposal", "brief"],
+        "destination": "03_Documents/Notes_and_Reports"
+      },
+      {
+        "name": "Manuals & Reference",
+        "keywords": ["manual", "guide", "handbook", "cheatsheet", "reference", "spec", "datasheet"],
+        "destination": "06_Reference/Manuals"
+      }
+    ],
+    "extension_routes": {
+      "03_Documents/Docs": [".pdf", ".doc", ".docx", ".odt", ".rtf", ".txt", ".md", ".pages"],
+      "03_Documents/Spreadsheets": [".xls", ".xlsx", ".xlsm", ".ods", ".numbers"],
+      "03_Documents/Presentations": [".ppt", ".pptx", ".odp", ".key"],
+      "04_Media/Images": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".bmp", ".tiff", ".heic", ".raw", ".ico"],
+      "04_Media/Audio": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a", ".aiff", ".mid", ".midi"],
+      "04_Media/Video": [".mp4", ".mov", ".mkv", ".avi", ".webm", ".wmv", ".m4v"],
+      "04_Media/Design": [".psd", ".ai", ".fig", ".sketch", ".xd", ".indd", ".xcf", ".blend"],
+      "05_Data_and_Code/Data": [".csv", ".tsv", ".json", ".jsonl", ".yaml", ".yml", ".xml", ".sql", ".sqlite", ".parquet"],
+      "05_Data_and_Code/Scripts": [".py", ".js", ".ts", ".jsx", ".tsx", ".html", ".css", ".java", ".go", ".rs", ".c", ".cpp", ".rb", ".php", ".ipynb"],
+      "06_Reference/Archives": [".zip", ".tar", ".gz", ".tgz", ".7z", ".rar", ".bz2"],
+      "06_Reference/Ebooks": [".epub", ".mobi", ".azw3"]
+    }
+  },
+  "shine": {
+    "long_path_warning_chars": 220,
+    "large_file_warning_mb": 250,
+    "flag_empty_folders": true,
+    "flag_naming_issues": true
+  },
+  "standardize": {
+    "naming_convention": "YYYY-MM-DD_Subject_Description.ext",
+    "daily_shine_minutes": 2,
+    "weekly_sort_day": "Friday",
+    "monthly_audit_day": 1
+  }
+}

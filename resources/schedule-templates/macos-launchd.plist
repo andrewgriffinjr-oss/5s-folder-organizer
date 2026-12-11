@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Opt-in macOS launchd template for a weekly read-only 5S Sustain Audit (Fridays at 16:00).
+  Replace /PATH/TO/... placeholders, copy to ~/Library/LaunchAgents/com.5s.organizer.audit.plist,
+  then run: launchctl load ~/Library/LaunchAgents/com.5s.organizer.audit.plist
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.5s.organizer.audit</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/env</string>
+    <string>python3</string>
+    <string>/PATH/TO/5s-folder-organizer/scripts/five_s_engine.py</string>
+    <string>audit</string>
+    <string>/PATH/TO/TARGET_FOLDER</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>5</integer>
+    <key>Hour</key>
+    <integer>16</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/tmp/5s-sustain-audit.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/5s-sustain-audit.err</string>
+</dict>
+</plist>

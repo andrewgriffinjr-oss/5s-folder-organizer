@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "profile_name": "Creative & Audio Studio 5S Workspace",
+  "safety": {
+    "keep_project_folders_intact": true
+  },
+  "exclusions": {
+    "extensions": [".song", ".als", ".flp", ".mxprj", ".mgrp", ".msnd", ".svq", ".prproj", ".aep", ".psd"],
+    "subjects": ["master-final", "stems-locked", "sample-library"],
+    "glob_patterns": ["README*", "5S_SOP.md", "RED_TAG_LOG.md"],
+    "folders": ["DoNotTouch", "SampleLibraries", "SoundBanks", "Plugins"]
+  },
+  "sort_red_tag": {
+    "enabled": true,
+    "stale_days": 180,
+    "review_deadline_days": 45,
+    "red_tag_duplicates": true,
+    "red_tag_temp_artifacts": true,
+    "red_tag_zero_byte_files": true,
+    "archive_to_zip": true
+  },
+  "set_in_order": {
+    "enabled": true,
+    "active_frequent_days": 21,
+    "route_recent_to_active": true,
+    "subject_routes": [
+      {
+        "name": "Masters & Final Mixes",
+        "keywords": ["master", "final", "mixdown", "release", "radio-edit"],
+        "destination": "04_Media/Audio_Masters"
+      },
+      {
+        "name": "Stems & Samples",
+        "keywords": ["stem", "vocal", "drum", "loop", "bass", "synth", "guitar"],
+        "destination": "04_Media/Audio_Stems"
+      },
+      {
+        "name": "Cover Art & Promo",
+        "keywords": ["cover", "artwork", "thumbnail", "promo", "banner", "flyer"],
+        "destination": "04_Media/Cover_Art"
+      }
+    ]
+  }
+}

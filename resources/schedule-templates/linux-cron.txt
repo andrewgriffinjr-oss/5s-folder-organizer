@@ -1,0 +1,3 @@
+# Opt-in Linux cron template for a weekly read-only 5S Sustain Audit (Fridays at 16:00).
+# Add via `crontab -e` after replacing paths:
+0 16 * * 5 /usr/bin/env python3 "/PATH/TO/5s-folder-organizer/scripts/five_s_engine.py" audit "/PATH/TO/TARGET_FOLDER" >> "$HOME/.5s-audit.log" 2>&1

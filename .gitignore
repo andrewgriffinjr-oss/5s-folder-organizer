@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local 5S runtime / test artifacts
+_tmp_5s_test_runs/
+_5S_System/
+_5S_RedTag_Review/
+*.zip

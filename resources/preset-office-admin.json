@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "profile_name": "Office & Admin 5S Workspace",
+  "exclusions": {
+    "extensions": [".lnk", ".url", ".ini", ".cfg", ".one", ".onetoc2"],
+    "subjects": ["payroll-master", "signed-original"],
+    "glob_patterns": ["README*", "5S_SOP.md", "RED_TAG_LOG.md", "Template_*"],
+    "folders": ["DoNotTouch", "ActiveTemplates", "SharedSync"]
+  },
+  "sort_red_tag": {
+    "enabled": true,
+    "stale_days": 120,
+    "review_deadline_days": 30,
+    "red_tag_duplicates": true,
+    "red_tag_temp_artifacts": true,
+    "red_tag_zero_byte_files": true,
+    "archive_to_zip": false
+  },
+  "set_in_order": {
+    "enabled": true,
+    "active_frequent_days": 14,
+    "route_recent_to_active": true,
+    "subject_routes": [
+      {
+        "name": "Finance, Tax & Invoices",
+        "keywords": ["invoice", "receipt", "tax", "budget", "payroll", "expense", "statement", "w2", "1099", "billing", "po"],
+        "destination": "03_Documents/Finance"
+      },
+      {
+        "name": "HR & Legal",
+        "keywords": ["contract", "agreement", "nda", "policy", "handbook", "offer", "benefits", "legal"],
+        "destination": "03_Documents/Legal_and_HR"
+      },
+      {
+        "name": "Clients & Proposals",
+        "keywords": ["client", "proposal", "quote", "sow", "deck", "pitch"],
+        "destination": "03_Documents/Clients"
+      },
+      {
+        "name": "Meeting Notes & SOPs",
+        "keywords": ["meeting", "minutes", "agenda", "sop", "checklist", "report", "summary"],
+        "destination": "03_Documents/Notes_and_Reports"
+      }
+    ]
+  }
+}
